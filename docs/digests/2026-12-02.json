@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:30:19.610Z",
+  "intro": "L'actualité technique de ce jour met en lumière la sécurité logicielle avec la correction d'une vulnérabilité critique dans ClamAV, ainsi que l'optimisation des performances front-end et du typage avec la sortie de Ty 1.0 pour Python. Les développeurs pourront également découvrir les nouveautés de TinyGo pour les environnements contraints et l'intérêt croissant des illustrations générées par code piloté par l'intelligence artificielle.",
+  "count": 5,
+  "items": [
+    {
+      "title": "ClamAV's phishing URL parser can overrun a stack buffer",
+      "url": "https://dev.to/jeffreyciend/clamavs-phishing-url-parser-can-overrun-a-stack-buffer-2e61",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-02T08:27:03.000Z",
+      "category": "security",
+      "tags": [
+        "clamav",
+        "vulnerability",
+        "security"
+      ],
+      "tldr": "ClamAV a corrigé une erreur de gestion de tampon de pile dans son analyseur d'URL de phishing (CVE-2026-76411). Cette vulnérabilité touchait plusieurs versions lors de l'analyse d'e-mails malveillants."
+    },
+    {
+      "title": "Your Photo Grid Is Responsive. Are Its Image Downloads?",
+      "url": "https://dev.to/gallerydock/your-photo-grid-is-responsive-are-its-image-downloads-3jo",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-02T08:25:00.000Z",
+      "category": "dev",
+      "tags": [
+        "frontend",
+        "performance",
+        "images",
+        "html"
+      ],
+      "tldr": "Une grille photo responsive peut afficher des miniatures en CSS tout en téléchargeant inutilement des images haute résolution d'origine. Il est crucial d'optimiser le chargement des images pour les appareils mobiles."
+    },
+    {
+      "title": "TinyGo 0.45.0 Released",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T03:49:59.000Z",
+      "category": "dev",
+      "tags": [
+        "golang",
+        "tinygo",
+        "release"
+      ],
+      "tldr": "La version 0.45.0 de TinyGo est désormais disponible, apportant son lot d'améliorations pour ce compilateur Go destiné aux microcontrôleurs et environnements contraints."
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T01:56:11.000Z",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "illustrations",
+        "code"
+      ],
+      "tldr": "Les illustrations générées par du code piloté par l'IA s'avèrent souvent plus utiles et précises que les simples images produites par les modèles génératifs traditionnels."
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-01T16:55:20.000Z",
+      "category": "dev",
+      "tags": [
+        "python",
+        "type-checker",
+        "astral",
+        "performance"
+      ],
+      "tldr": "Sortie de Ty 1.0, un vérificateur de types et serveur de langage pour Python développé par Astral, conçu pour offrir des performances élevées."
+    }
+  ]
+}

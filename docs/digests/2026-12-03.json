@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:30:08.542Z",
+  "intro": "L'actualité technique de ce jour met en lumière les impératifs de la sécurité des infrastructures, marqués par l'urgence d'une transition vers la cryptographie post-quantique et la gestion des vulnérabilités logicielles. Du côté du développement, les discussions s'articulent autour des limites rencontrées par certaines optimisations web modernes, des évolutions des langages de programmation système et des défis inhérents au traitement des données.",
+  "count": 6,
+  "items": [
+    {
+      "title": "We tested View Transitions and Speculation Rules. Here's why we rolled them back",
+      "url": "https://dev.to/subito/we-tested-view-transitions-and-speculation-rules-heres-why-we-rolled-them-back-18lp",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-03T08:28:29.000Z",
+      "category": "dev",
+      "tags": [
+        "web",
+        "performance",
+        "ux"
+      ],
+      "tldr": "L'équipe de Subito a testé les View Transitions et Speculation Rules pour améliorer la navigation, mais a finalement dû faire marche arrière."
+    },
+    {
+      "title": "HoloViz Lumen lets YAML tags reach the dashboard process",
+      "url": "https://dev.to/johnettagaweraks/holoviz-lumen-lets-yaml-tags-reach-the-dashboard-process-h6h",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-03T08:28:00.000Z",
+      "category": "security",
+      "tags": [
+        "cve",
+        "yaml",
+        "python",
+        "vulnerability"
+      ],
+      "tldr": "Une vulnérabilité (CVE-2026-141342) affecte HoloViz Lumen jusqu'à la version 1.4.0 en raison de l'utilisation de loader PyYAML non sécurisé."
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "category": "security",
+      "tags": [
+        "wireguard",
+        "crypto",
+        "ai",
+        "networking"
+      ],
+      "tldr": "Discussion autour de WireGuard v2, de la cryptographie post-quantique et de découvertes récentes en IA."
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T18:42:21.000Z",
+      "category": "dev",
+      "tags": [
+        "zig",
+        "parser",
+        "language"
+      ],
+      "tldr": "Le langage Zig intègre un analyseur et un formateur de nombres à virgule flottante améliorés."
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T15:52:27.000Z",
+      "category": "security",
+      "tags": [
+        "nsa",
+        "crypto",
+        "quantum"
+      ],
+      "tldr": "La NSA conseille une transition immédiate vers la cryptographie post-quantique afin de protéger les infrastructures nationales."
+    },
+    {
+      "title": "Advent of CVE - Le calendrier de l'Avent des hackers",
+      "url": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-02T06:00:00.000Z",
+      "category": "security",
+      "tags": [
+        "cve",
+        "challenge",
+        "hacking"
+      ],
+      "tldr": "Advent of CVE propose un calendrier de l'Avent centré sur des défis de sécurité basés sur de véritables vulnérabilités."
+    }
+  ]
+}

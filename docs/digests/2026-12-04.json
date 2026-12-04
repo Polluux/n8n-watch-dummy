@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T08:30:32.974Z",
+  "intro": "La sécurité informatique domine l'actualité technique de ce jour, entre la nécessité absolue de valider les données côté serveur sans faire confiance aux interfaces front-end, l'anticipation des menaces cryptographiques post-quantiques dans les réseaux distribués, et la gestion rigoureuse des infrastructures réseau et des certificats. Les ingénieurs doivent également composer avec des évolutions de permissions strictes sur les systèmes d'exploitation et des incidents de gouvernance DNS impactant le matériel, tandis que quelques notes plus nostalgiques rappellent l'évolution de l'ergonomie logicielle et du rétrogaming.",
+  "count": 8,
+  "items": [
+    {
+      "title": "Frontend security for enterprise apps: the client is untrusted",
+      "url": "https://dev.to/adilbenmoussa/frontend-security-for-enterprise-apps-the-client-is-untrusted-go7",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-04T08:26:11.000Z",
+      "category": "security",
+      "tags": [
+        "frontend",
+        "security",
+        "api",
+        "enterprise"
+      ],
+      "tldr": "Cet article rappelle qu'en architecture d'entreprise, le client ne doit jamais être considéré comme sûr. Il est toujours possible de contourner l'interface utilisateur pour interroger directement l'API."
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T05:16:56.000Z",
+      "category": "security",
+      "tags": [
+        "chrome",
+        "https",
+        "security",
+        "browser"
+      ],
+      "tldr": "Google détaille les mesures mises en place dans Chrome pour renforcer la sécurité et la protection des connexions HTTPS."
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-03T21:41:18.000Z",
+      "category": "security",
+      "tags": [
+        "macos",
+        "accessibility",
+        "permissions",
+        "apple"
+      ],
+      "tldr": "L'introduction d'un nouvel avertissement concernant les permissions d'accessibilité dans macOS fait débat en raison de son caractère jugé excessif."
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-03T18:29:02.000Z",
+      "category": "security",
+      "tags": [
+        "tailscale",
+        "crypto",
+        "quantum",
+        "networking"
+      ],
+      "tldr": "Tailscale intègre l'échange de clés post-quantique dans sa version 1.106 afin de sécuriser les réseaux face aux futures menaces cryptographiques."
+    },
+    {
+      "title": "Xerox laisse expirer un domaine et ses imprimantes renvoient vers du porno",
+      "url": "https://korben.info/xerox-laisse-expirer-un-domaine-et-ses-imprimantes-renvoient-vers-du-porno.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-03T15:09:08.000Z",
+      "category": "security",
+      "tags": [
+        "dns",
+        "security",
+        "domain",
+        "hardware"
+      ],
+      "tldr": "Suite à l'expiration d'un nom de domaine racheté par un tiers, des codes QR d'imprimantes Xerox au Royaume-Uni ont redirigé vers un site pornographique, poussant l'entreprise à remplacer les étiquettes."
+    },
+    {
+      "title": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
+      "url": "https://korben.info/guides-style-interface-wichary.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-03T12:11:51.000Z",
+      "category": "other",
+      "tags": [
+        "ui",
+        "history",
+        "design",
+        "archive"
+      ],
+      "tldr": "Un site rassemble une vaste archive de vieux guides de style d'interface, allant de l'Apple Lisa de 1980 jusqu'aux systèmes d'exploitation modernes."
+    },
+    {
+      "title": "La PlayStation en Lego démarre enfin pour de vrai !",
+      "url": "https://korben.info/brickstation-playstation-lego.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-03T11:55:57.000Z",
+      "category": "other",
+      "tags": [
+        "raspberrypi",
+        "lego",
+        "playstation",
+        "retrogaming"
+      ],
+      "tldr": "Le projet BrickStation intègre un Raspberry Pi Zero 2 W dans un set Lego PlayStation pour faire tourner des jeux de première génération avec des effets sonores."
+    },
+    {
+      "title": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
+      "url": "https://korben.info/need-for-speed-se-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-03T08:38:01.000Z",
+      "category": "other",
+      "tags": [
+        "gaming",
+        "retro",
+        "emulator",
+        "pc"
+      ],
+      "tldr": "Spirited Drive permet de faire tourner le jeu The Need for Speed Special Edition de 1996 de manière native sur ordinateurs modernes grâce à un support multi-plateforme."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:30:08.032Z",
+  "intro": "L'actualité technique de ce jour met en lumière d'importants enjeux de sécurité avec la divulgation de vulnérabilités critiques dans le moteur PHP et l'annonce par Google du blocage prochain des certificats P-256 sous Chrome. Côté développement et infrastructure, la sortie de Wireshark 5.0 et l'optimisation des interfaces de données front-end enrichissent la boîte à outils du débogage. Enfin, l'écosystème progresse sur l'assistance mathématique formelle grâce aux assistants de preuve et aux modèles ouverts.",
+  "count": 7,
+  "items": [
+    {
+      "title": "PHP2Shell: what CVE-2026-109618 and CVE-2026-109619 mean for your servers",
+      "url": "https://dev.to/marcinharasim/php2shell-what-cve-2026-109618-and-cve-2026-109619-mean-for-your-servers-1eic",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-07T08:23:45.000Z",
+      "category": "security",
+      "tags": [
+        "php",
+        "cve",
+        "vulnerability",
+        "patch"
+      ],
+      "tldr": "Deux failles critiques dans le moteur PHP, baptisées PHP2Shell (CVE-2026-109618 et CVE-2026-109619), permettent à un attaquant d'obtenir l'exécution de code à distance sans authentification. Il est fortement conseillé de mettre à jour immédiatement ses serveurs."
+    },
+    {
+      "title": "Tree Data vs. Row Grouping: Which Should You Use?",
+      "url": "https://dev.to/davidvela/tree-data-vs-row-grouping-which-should-you-use-1lli",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-07T08:22:24.000Z",
+      "category": "dev",
+      "tags": [
+        "javascript",
+        "ui",
+        "frontend",
+        "data-grid"
+      ],
+      "tldr": "Comparaison entre les structures de données hiérarchiques (Tree Data) et le regroupement par lignes (Row Grouping) dans les grilles de données JavaScript, afin de choisir la bonne approche selon le contexte."
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "category": "other",
+      "tags": [
+        "ascii",
+        "3d",
+        "animation",
+        "fun"
+      ],
+      "tldr": "Pelican Ride est une animation 3D originale représentant un pélican en ASCII sur un vélo, le tout rendu dans un seul fichier."
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T01:58:58.000Z",
+      "category": "other",
+      "tags": [
+        "math",
+        "lean",
+        "proof",
+        "research"
+      ],
+      "tldr": "Une résolution anonyme formalisée via l'assistant de preuve Lean concernant la résolution des singularités en mathématiques."
+    },
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "category": "ai",
+      "tags": [
+        "llm",
+        "research",
+        "math",
+        "open-source"
+      ],
+      "tldr": "Initiative visant à rendre les modèles d'intelligence artificielle open-source plus fiables pour assister les chercheurs en mathématiques."
+    },
+    {
+      "title": "Wireshark 5.0 : la capture associe enfin chaque paquet au programme qui l'a envoyé",
+      "url": "https://jurojin.net/wireshark-5/",
+      "source": "jdh",
+      "sourceName": "Journal du Hacker",
+      "publishedAt": "2026-12-05T18:50:26.000Z",
+      "category": "devops",
+      "tags": [
+        "wireshark",
+        "networking",
+        "linux",
+        "debugging"
+      ],
+      "tldr": "La version 5.0 de Wireshark introduit l'option --process-info permettant d'associer chaque paquet capturé au programme exact qui l'a émis ou reçu sous Linux, Windows et macOS."
+    },
+    {
+      "title": "Chrome bloquera les autorités en P-256",
+      "url": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-05T14:09:25.000Z",
+      "category": "security",
+      "tags": [
+        "chrome",
+        "ssl",
+        "certificat",
+        "ecdsa"
+      ],
+      "tldr": "À partir de mars 2027, le navigateur Chrome bloquera les sites web dont la chaîne de certificats s'appuie sur une autorité utilisant une clé ECDSA P-256."
+    }
+  ]
+}

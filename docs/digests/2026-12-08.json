@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T08:30:13.038Z",
+  "intro": "L'actualité de ce jour est dominée par des enjeux de sécurité critiques, entre des vulnérabilités majeures touchant les noyaux Linux et plusieurs logiciels de premier plan comme TeamViewer ou Exchange. Parallèlement, l'écosystème du développement évolue avec l'optimisation des assistants IA et de nouveaux standards de configuration, tandis que des projets atypiques repoussent les limites de TypeScript.",
+  "count": 10,
+  "items": [
+    {
+      "title": "Connecting Claude Desktop, Cursor & AI Agents to Structured Marketplace Data via MCP & llms.txt",
+      "url": "https://dev.to/jistudiodev/connecting-claude-desktop-cursor-ai-agents-to-structured-marketplace-data-via-mcp-llmstxt-p8n",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-08T08:27:14.000Z",
+      "category": "ai",
+      "tags": [
+        "mcp",
+        "llm",
+        "ai agents"
+      ],
+      "tldr": "Les assistants de code IA fonctionnent beaucoup mieux lorsque les données structurées suivent des standards ouverts comme le protocole MCP et llms.txt."
+    },
+    {
+      "title": "One AGENTS.md for Claude Code, Codex and Cursor: Import, Don't Copy",
+      "url": "https://dev.to/promptmaster/one-agentsmd-for-claude-code-codex-and-cursor-import-dont-copy-4495",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-08T08:26:56.000Z",
+      "category": "ai",
+      "tags": [
+        "claude code",
+        "cursor",
+        "documentation"
+      ],
+      "tldr": "Plutôt que de dupliquer les instructions pour chaque assistant IA, il est préférable d'importer un fichier unique AGENTS.md pour éviter les incohérences."
+    },
+    {
+      "title": "TeamViewer - La mise à jour ou tchitchi !",
+      "url": "https://korben.info/teamviewer-faille-critique-cvss-10.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-08T07:15:21.000Z",
+      "category": "security",
+      "tags": [
+        "teamviewer",
+        "rce",
+        "vulnérabilité"
+      ],
+      "tldr": "Une chaîne de failles critique notée 10/10 sur TeamViewer permet l'exécution de code à distance sans authentification, nécessitant une mise à jour immédiate."
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T01:32:55.000Z",
+      "category": "security",
+      "tags": [
+        "zoom",
+        "zero-day",
+        "rce"
+      ],
+      "tldr": "Découverte d'une vulnérabilité zero-day de type RCE (exécution de code à distance) au sein du codec vidéo personnalisé de Zoom."
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T00:30:19.000Z",
+      "category": "dev",
+      "tags": [
+        "typescript",
+        "math",
+        "types"
+      ],
+      "tldr": "Un projet insolite implémente un démonstrateur de théorème en TypeScript pur pour vérifier formellement l'hypothèse de Riemann."
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T23:38:36.000Z",
+      "category": "dev",
+      "tags": [
+        "gestion de projet",
+        "claude code",
+        "outil"
+      ],
+      "tldr": "Frostbyte est une alternative légère à Linear conçue spécifiquement pour les développeurs utilisant Claude Code et cherchant à planifier leurs applications."
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "category": "security",
+      "tags": [
+        "linux",
+        "kernel",
+        "tcp"
+      ],
+      "tldr": "Une faille présente dans les noyaux Linux depuis la version 4.11 permet à des utilisateurs non privilégiés de détourner des ports TCP."
+    },
+    {
+      "title": "Faille Exchange exploitée dans OWA - La parade et son piège",
+      "url": "https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-07T13:09:53.000Z",
+      "category": "security",
+      "tags": [
+        "exchange",
+        "xss",
+        "owa"
+      ],
+      "tldr": "Une faille XSS active sur OWA touche tous les serveurs Exchange SE sans correctif direct, et la parade proposée par Microsoft comporte des risques."
+    },
+    {
+      "title": "☕️ Microsoft alerte sur une faille XSS au niveau d’Outlook Web Access (OWA)",
+      "url": "https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-07T08:35:51.000Z",
+      "category": "security",
+      "tags": [
+        "microsoft",
+        "exchange",
+        "xss"
+      ],
+      "tldr": "Microsoft alerte sur une vulnérabilité XSS critique (CVE-2026-145693) affectant Outlook Web Access (OWA) sur les serveurs Exchange."
+    },
+    {
+      "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+      "url": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-06T10:25:25.000Z",
+      "category": "other",
+      "tags": [
+        "jeu",
+        "rétro",
+        "open source"
+      ],
+      "tldr": "OpenD2K permet de rejouer au jeu de stratégie Dune 2000 de manière native sur de multiples plateformes modernes comme Mac, Linux et mobile."
+    }
+  ]
+}

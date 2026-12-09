@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T08:30:07.018Z",
+  "intro": "L'actualité technique du jour met en avant les exigences croissantes en matière de fiabilité logicielle avec l'intégration de la vérification formelle pour Rust via l'assistant de preuve Lean 4. Parallèlement, la vigilance reste de mise sur le plan opérationnel à la suite d'une mise à jour de sécurité critique concernant les chaînes d'intégration continue de HashiCorp.",
+  "count": 2,
+  "items": [
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "category": "dev",
+      "tags": [
+        "rust",
+        "lean4",
+        "formal verification"
+      ],
+      "tldr": "Anneal est un outil de Google permettant la vérification formelle de programmes Rust en utilisant Lean 4."
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "category": "security",
+      "tags": [
+        "hashicorp",
+        "ci/cd",
+        "security update"
+      ],
+      "tldr": "Une mise à jour de sécurité a été publiée concernant les systèmes d'intégration continue (CI) de HashiCorp."
+    }
+  ]
+}

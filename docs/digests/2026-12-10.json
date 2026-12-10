@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:30:53.502Z",
+  "intro": "Cette édition met en lumière une actualité particulièrement chargée en matière de sécurité, marquée par de multiples vulnérabilités critiques touchant Apache, Fortinet, Cisco et le framework .NET, dont certaines font déjà l'objet d'exploitations actives. En parallèle, l'écosystème logiciel évolue avec l'impact croissant de l'intelligence artificielle dans la détection de bugs pour SQLite, des avancées notables dans l'ingénierie des interfaces et du rendu graphique, ainsi que des curiosités en matière de rétro-ingénierie et de développement systémique.",
+  "count": 9,
+  "items": [
+    {
+      "title": "The text that grows in landscape on iPhone Safari",
+      "url": "https://dev.to/driftstack/the-text-that-grows-in-landscape-on-iphone-safari-1bmg",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-10T08:26:00.000Z",
+      "category": "dev",
+      "tags": [
+        "safari",
+        "css",
+        "ios",
+        "frontend"
+      ],
+      "tldr": "Sur iPhone Safari, le moteur du navigateur redimensionne parfois automatiquement le texte lors du passage en mode paysage, ce qui peut casser la mise en page. Ce comportement inattendu modifie l'affichage initialement prévu par le CSS."
+    },
+    {
+      "title": "Apache HTTP/2 Vulnerability: Upgrade to Apache 2.4.72 for CVE-2026-137827",
+      "url": "https://dev.to/hackerme/apache-http2-vulnerability-upgrade-to-apache-2472-for-cve-2026-137827-1abm",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-10T08:25:36.000Z",
+      "category": "security",
+      "tags": [
+        "apache",
+        "http2",
+        "vulnerability",
+        "cve"
+      ],
+      "tldr": "Une nouvelle vulnérabilité critique affecte le protocole HTTP/2 d'Apache et nécessite une mise à jour vers la version 2.4.72. Aucun cas d'exploitation n'a encore été signalé pour le moment."
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T01:10:32.000Z",
+      "category": "security",
+      "tags": [
+        "fortinet",
+        "auth",
+        "vulnerability",
+        "cvss"
+      ],
+      "tldr": "Fortinet a confirmé qu'une faille de contournement d'authentification dans FortiManager est activement exploitée. Cette vulnérabilité présente un score CVSS critique de 9.6."
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T00:10:33.000Z",
+      "category": "security",
+      "tags": [
+        "cisco",
+        "rce",
+        "security",
+        "exploit"
+      ],
+      "tldr": "Une vulnérabilité critique d'exécution de code à distance sans authentification touche la passerelle d'e-mail sécurisée de Cisco. Elle fait actuellement l'objet d'exploitations actives."
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T21:29:44.000Z",
+      "category": "other",
+      "tags": [
+        "linux",
+        "desktop",
+        "beos",
+        "gui"
+      ],
+      "tldr": "Olo est un nouvel environnement de bureau pour Linux inspiré de l'esprit du système d'exploitation BeOS. Il propose une expérience utilisateur originale pour les amateurs de rétro-informatique."
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T21:03:04.000Z",
+      "category": "security",
+      "tags": [
+        "dotnet",
+        "aspnet",
+        "iis",
+        "rce"
+      ],
+      "tldr": "Une faille de sécurité dans .NET Framework permet à des attaquants non authentifiés d'exécuter du code arbitraire. Cette vulnérabilité impacte les environnements ASP.NET et IIS."
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T19:05:35.000Z",
+      "category": "dev",
+      "tags": [
+        "gpui",
+        "zed",
+        "rust",
+        "repository"
+      ],
+      "tldr": "Le framework GPUI dispose désormais de son propre dépôt de code indépendant. Cette transition facilite son utilisation et son développement en dehors du projet principal."
+    },
+    {
+      "title": "SQLite 3.55 ajoute 28 000 lignes de tests après 600 bugs trouvés par l'IA",
+      "url": "https://korben.info/sqlite-3-55-ajoute-28-000-lignes-de-tests-apres-600-bugs-trouves-par-lia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-09T15:48:07.000Z",
+      "category": "ai",
+      "tags": [
+        "sqlite",
+        "ai",
+        "testing",
+        "bugs"
+      ],
+      "tldr": "La version 3.55 de SQLite intègre 28 000 nouvelles lignes de tests après la découverte de plus de 600 bugs par l'intelligence artificielle en deux mois. Tous ces problèmes ont été corrigés par l'équipe."
+    },
+    {
+      "title": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+      "url": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "category": "other",
+      "tags": [
+        "gaming",
+        "retro",
+        "recompilation",
+        "pc"
+      ],
+      "tldr": "Le jeu Need for Speed III: Hot Pursuit de 1998 peut désormais tourner nativement sur PS3, PS Vita et PC grâce à une recompilation en C. Cette version nécessite le jeu d'origine et un patch spécifique."
+    }
+  ]
+}

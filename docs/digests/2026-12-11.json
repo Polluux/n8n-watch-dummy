@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:30:14.711Z",
+  "intro": "La sécurité des plateformes de développement est mise à rude épreuve avec la découverte d'une vulnérabilité critique par injection de prompt touchant l'ensemble des instances GitLab. Parallèlement, l'intelligence artificielle continue de transformer les pratiques d'ingénierie logicielle, marquée par l'arrivée de modèles ouverts dédiés à l'observabilité chez Grafana et par les performances accrues des nouveaux LLM spécialisés dans la résolution de tâches de code.",
+  "count": 4,
+  "items": [
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T20:13:06.000Z",
+      "category": "security",
+      "tags": [
+        "gitlab",
+        "security",
+        "prompt injection",
+        "ai"
+      ],
+      "tldr": "Une vulnérabilité de type injection de prompt affecte l'ensemble des instances de GitLab, posant des risques de sécurité majeurs."
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T19:39:30.000Z",
+      "category": "ai",
+      "tags": [
+        "llm",
+        "diffusion",
+        "ai",
+        "benchmark"
+      ],
+      "tldr": "ZAYA1.5-8B-Diffusion atteint 61,1 % sur SWE-bench Verified tout en offrant un décodage 2,1 fois plus rapide."
+    },
+    {
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T19:37:37.000Z",
+      "category": "ai",
+      "tags": [
+        "grafana",
+        "observability",
+        "open-weight",
+        "ai"
+      ],
+      "tldr": "Grafana lance des modèles ouverts spécialisés pour améliorer l'observabilité et la prise de décision."
+    },
+    {
+      "title": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
+      "url": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-10T09:51:50.000Z",
+      "category": "security",
+      "tags": [
+        "retro",
+        "trojan",
+        "simulation",
+        "security"
+      ],
+      "tldr": "Trojan Simulator permet de revivre l'époque des célèbres chevaux de Troie comme SubSeven et NetBus directement dans le navigateur."
+    }
+  ]
+}

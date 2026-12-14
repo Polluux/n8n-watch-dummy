@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:30:15.788Z",
+  "intro": "L'actualité technique du jour met en avant le développement front-end et l'ingénierie créative avec la conception d'analyseurs locaux et de composants d'interface modulaires pilotés par CSS. La sécurité reste un enjeu critique suite à la découverte d'une faille cryptographique sur les protocoles SSH, tandis que l'innovation logicielle s'illustre à travers des émulateurs rétro et des projets de génération de mondes ouverts par reconnaissance vocale.",
+  "count": 5,
+  "items": [
+    {
+      "title": "Building a Zero-Backend Skincare INCI Parser in Vanilla JS: Preserving Ranges and Honest \"Unrated\" Data",
+      "url": "https://dev.to/hex_builder/building-a-zero-backend-skincare-inci-parser-in-vanilla-js-preserving-ranges-and-honest-unrated-470f",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-14T08:19:10.000Z",
+      "category": "dev",
+      "tags": [
+        "javascript",
+        "parser",
+        "frontend"
+      ],
+      "tldr": "Création d'un analyseur INCI pour les produits de soin en JavaScript vanilla, conçu pour fonctionner directement dans le navigateur sans backend."
+    },
+    {
+      "title": "40 game UI components, 4 genre skins, one stylesheet",
+      "url": "https://dev.to/noterbrew/40-game-ui-components-4-genre-skins-one-stylesheet-90n",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-14T08:18:58.000Z",
+      "category": "dev",
+      "tags": [
+        "ui",
+        "css",
+        "game-dev"
+      ],
+      "tldr": "Une collection de 40 composants d'interface utilisateur pour le jeu vidéo, proposant quatre thèmes différents pilotés par une unique feuille de style."
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "category": "security",
+      "tags": [
+        "cve",
+        "ssh",
+        "vulnerability",
+        "cryptography"
+      ],
+      "tldr": "Une vulnérabilité de fuite temporelle dans Dropbear SSH permet l'extraction de clés privées ECDSA."
+    },
+    {
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "url": "https://stass.github.io/webcadr/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T00:25:12.000Z",
+      "category": "other",
+      "tags": [
+        "emulator",
+        "lisp",
+        "retro"
+      ],
+      "tldr": "Un émulateur de machine Lisp MIT CADR entièrement fonctionnel qui s'exécute directement dans le navigateur web."
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-13T14:14:38.000Z",
+      "category": "ai",
+      "tags": [
+        "gamedev",
+        "voice",
+        "ai"
+      ],
+      "tldr": "Un projet insolite transforme une ville entière en monde ouvert de jeu vidéo 3D grâce à des interactions vocales avec un ancien appareil Echo Dot."
+    }
+  ]
+}

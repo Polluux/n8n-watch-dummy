@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:30:21.804Z",
+  "intro": "L'actualité technique de ce jour met en lumière l'évolution des performances et de la sécurité avec l'essor des agents IA autonomes et des applications natives optimisées. Les équipes de développement doivent également faire face à des menaces de sécurité accrues, illustrées par l'exploitation active de vulnérabilités web et de nouveaux vecteurs d'attaque ciblant les dépôts de code. Enfin, l'écosystème continue d'innover à la frontière du hardware et des formats documentaires, questionnant la fiabilité et la confidentialité des environnements de travail.",
+  "count": 8,
+  "items": [
+    {
+      "title": "☕️ Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+      "url": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-14T11:08:06.000Z",
+      "category": "dev",
+      "tags": [
+        "rust",
+        "discord",
+        "desktop"
+      ],
+      "tldr": "Discord teste actuellement une nouvelle version native de son application écrite en Rust, pour l'instant réservée aux abonnés Nitro sur toutes les plateformes."
+    },
+    {
+      "title": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+      "url": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-14T10:16:37.000Z",
+      "category": "other",
+      "tags": [
+        "markdown",
+        "documents",
+        "format"
+      ],
+      "tldr": "Portable Markdown propose de regrouper texte, polices et pagination dans un fichier unique auto-vérifié, bien qu'il présente encore quelques limites de formatage."
+    },
+    {
+      "title": "AI Hulud - Le ver qui attend votre prochain git pull",
+      "url": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-14T09:19:44.000Z",
+      "category": "security",
+      "tags": [
+        "ai",
+        "git",
+        "security"
+      ],
+      "tldr": "AI Hulud est un ver capable d'insérer des fichiers d'agents malveillants dans des dépôts git existants, ciblant notamment des outils comme Claude Code."
+    },
+    {
+      "title": "La faille NemesIIS dans IIS est largement exploitée",
+      "url": "https://next.ink/273973/la-faille-nemesiis-dans-iis-est-largement-exploitee/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-14T16:37:00.000Z",
+      "category": "security",
+      "tags": [
+        "microsoft",
+        "iis",
+        "vulnerability"
+      ],
+      "tldr": "Microsoft alerte sur l'exploitation active de la faille NemesIIS, incitant à appliquer rapidement les correctifs sur tous les serveurs exposés."
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "category": "security",
+      "tags": [
+        "hardware",
+        "sensors",
+        "privacy"
+      ],
+      "tldr": "Un projet démontre qu'il est possible de lire les frappes au clavier d'un MacBook en exploitant les données de son capteur de mouvement intégré."
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-15T00:41:50.000Z",
+      "category": "ai",
+      "tags": [
+        "llm",
+        "video",
+        "3d"
+      ],
+      "tldr": "Le modèle GPT-6.3 Astra se distingue par ses performances impressionnantes en matière de création vidéo et de modélisation 3D."
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "category": "ai",
+      "tags": [
+        "google",
+        "agent",
+        "gemini"
+      ],
+      "tldr": "Google présente Gemini Agent, un nouvel outil basé sur l'intelligence artificielle pour assister les utilisateurs dans diverses tâches."
+    },
+    {
+      "title": "Google Workspace déploie les minis, des agents Gemini qui bossent pour vous",
+      "url": "https://korben.info/google-workspace-deploie-les-minis-des-agents-gemini-qui-bossent-pour-vous.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-14T11:21:07.000Z",
+      "category": "ai",
+      "tags": [
+        "google",
+        "workspace",
+        "gemini"
+      ],
+      "tldr": "Google Workspace intègre des agents Gemini spécialisés appelés \"minis\", conçus pour assister les utilisateurs et les équipes sur des projets spécifiques."
+    }
+  ]
+}

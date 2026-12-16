@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:32:28.149Z",
+  "intro": "La robustesse logicielle et la gestion rigoureuse des données reviennent au premier plan, illustrées par les pièges des nombres à virgule flottante et les oublis d'initialisation dans les constructeurs. Parallèlement, l'intelligence artificielle continue de transformer les pratiques de développement et d'automatisation, qu'il s'agisse d'évaluer la fiabilité des agents de codage, de déléguer des tâches complexes ou de sécuriser les firmwares face aux modifications générées par des outils automatisés.",
+  "count": 8,
+  "items": [
+    {
+      "title": "Floats will lose your money: decimals and rounding",
+      "url": "https://dev.to/arifintahu/floats-will-lose-your-money-decimals-and-rounding-19dn",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-16T08:14:51.000Z",
+      "category": "dev",
+      "tags": [
+        "javascript",
+        "decimals",
+        "finance",
+        "rounding"
+      ],
+      "tldr": "L'utilisation de nombres à virgule flottante en programmation peut engendrer des erreurs de calcul invisibles mais problématiques dans les systèmes financiers. Il est essentiel d'utiliser des types adaptés pour éviter ces pertes d'argent."
+    },
+    {
+      "title": "A Trim That Ran Everywhere Except the Constructor",
+      "url": "https://dev.to/ssukhpinder/a-trim-that-ran-everywhere-except-the-constructor-19po",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-16T08:13:57.000Z",
+      "category": "dev",
+      "tags": [
+        "debugging",
+        "constructors",
+        "properties",
+        "code"
+      ],
+      "tldr": "Un bogue subtil de correspondance de noms est survenu parce que la logique de nettoyage des chaînes (trim) n'était pas exécutée lors du passage par le constructeur. Cela illustre l'importance d'appliquer les transformations de données de manière uniforme."
+    },
+    {
+      "title": "I Tested an AI Coding Agent Guardrail Across 160 Real NVIDIA Commits. Here Is What Broke (and What Worked).",
+      "url": "https://dev.to/aaryanrwt/i-tested-an-ai-coding-agent-guardrail-across-160-real-nvidia-commits-here-is-what-broke-and-what-6o0",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-16T08:05:02.000Z",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "coding-agent",
+        "guardrail",
+        "commits"
+      ],
+      "tldr": "Un test de gardes-fous sur des agents de codage IA à travers 160 commits réels met en lumière les modes de défaillance silencieux, notamment les modifications de fonctions inattendues."
+    },
+    {
+      "title": "🎄 Merry Christmas in Advance – Pure CSS Art ✨",
+      "url": "https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-16T07:30:28.000Z",
+      "category": "other",
+      "tags": [
+        "css",
+        "art",
+        "christmas",
+        "design"
+      ],
+      "tldr": "Une démonstration impressionnante d'art entièrement réalisée en CSS met en scène des paysages et personnages de Noël. C'est une création visuelle remarquable conçue par un développeur."
+    },
+    {
+      "title": "Fujifilm et Ricoh mettent en garde contre les firmwares d’appareils photo bricolés à l’IA",
+      "url": "https://next.ink/274141/fujifilm-et-ricoh-mettent-en-garde-contre-les-firmwares-dappareils-photo-bricoles-a-lia/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-15T16:24:24.000Z",
+      "category": "security",
+      "tags": [
+        "firmware",
+        "camera",
+        "ai",
+        "security"
+      ],
+      "tldr": "Fujifilm et Ricoh alertent sur les risques liés aux firmwares d'appareils photo modifiés par des outils d'IA. Ces pratiques de bidouillage peuvent compromettre la stabilité et la sécurité du matériel."
+    },
+    {
+      "title": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
+      "url": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-15T10:24:01.000Z",
+      "category": "ai",
+      "tags": [
+        "video",
+        "editing",
+        "ai",
+        "mcp"
+      ],
+      "tldr": "WeftCut est un logiciel de montage vidéo open source qui délègue le pilotage de la timeline à des assistants IA comme Claude Code ou Codex. Les modifications peuvent être facilement examinées et annulées en bloc."
+    },
+    {
+      "title": "Microsoft dégaine une préversion en Rust de son application Xbox",
+      "url": "https://next.ink/274057/microsoft-degaine-une-preversion-en-rust-de-son-application-xbox/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-15T09:35:00.000Z",
+      "category": "dev",
+      "tags": [
+        "rust",
+        "microsoft",
+        "xbox",
+        "performance"
+      ],
+      "tldr": "Microsoft propose une version préliminaire de son application Xbox réécrite en Rust, visant des performances nettement supérieures. Cette initiative témoigne de l'adoption croissante du langage au sein de l'écosystème de l'entreprise."
+    },
+    {
+      "title": "Claude peut maintenant fabriquer vos widgets sur iPhone et Android",
+      "url": "https://korben.info/claude-peut-maintenant-fabriquer-vos-widgets-sur-iphone-et-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-15T08:40:18.000Z",
+      "category": "ai",
+      "tags": [
+        "claude",
+        "widgets",
+        "mobile",
+        "ai"
+      ],
+      "tldr": "Anthropic lance une bêta permettant aux utilisateurs abonnés de faire concevoir des widgets personnalisés pour iOS et Android directement par Claude. Chaque widget peut effectuer un nombre limité de requêtes quotidiennes."
+    }
+  ]
+}

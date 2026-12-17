@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:30:32.470Z",
+  "intro": "L actualite technique du jour est largement dominee par des sujets de securite critique, allant d une vulnerabilite majeure dans le noyau Linux et des failles sur iOS et Redis jusqu aux correctifs de PgBouncer. En parallele, l ecosysteme logiciel evolue avec de nouvelles avancees en matiere d intelligence artificielle appliquee a la cyberdefense, des outils de contournement automatises, ainsi que des evolutions du cote du developpement frontend avec l arrivee des fonctions personnalisees en CSS.",
+  "count": 8,
+  "items": [
+    {
+      "title": "Creating Custom Functions in CSS using @function",
+      "url": "https://dev.to/salehmubashar/creating-custom-functions-in-css-using-function-3jf5",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-17T08:18:38.000Z",
+      "category": "dev",
+      "tags": [
+        "css",
+        "frontend",
+        "styling"
+      ],
+      "tldr": "La règle @function en CSS permet de définir des fonctions personnalisées pour créer des styles plus flexibles et éviter les répétitions de logique."
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "category": "security",
+      "tags": [
+        "pgbouncer",
+        "cve",
+        "database",
+        "patch"
+      ],
+      "tldr": "La version 1.26.2 de PgBouncer corrige 10 vulnérabilités CVE, incluant un problème lié à la connexion avec le mot de passe 'MD5'."
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
+      "category": "security",
+      "tags": [
+        "linux",
+        "kernel",
+        "security",
+        "cve"
+      ],
+      "tldr": "Une vulnérabilité d'élévation de privilèges sous Linux a été découverte, touchant tous les noyaux depuis la version 4.20."
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T19:19:40.000Z",
+      "category": "security",
+      "tags": [
+        "ios",
+        "apple",
+        "privacy",
+        "cve"
+      ],
+      "tldr": "Un contournement de permission sur iOS permettait à une application d'accéder à la caméra malgré un refus de l'utilisateur."
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T18:45:47.000Z",
+      "category": "security",
+      "tags": [
+        "redis",
+        "breach",
+        "database"
+      ],
+      "tldr": "Redis a confirmé une violation de sécurité ayant mené au vol de 8,4 Mo de sauvegardes provenant de 26 bases de données clientes."
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "security",
+        "bots"
+      ],
+      "tldr": "Allstate fait face à des attaques quasi continues menées par des outils basés sur l'intelligence artificielle."
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T16:03:28.000Z",
+      "category": "ai",
+      "tags": [
+        "google",
+        "ai",
+        "cybersecurity"
+      ],
+      "tldr": "Google a annoncé Gemini Titanium, un nouveau modèle orienté vers la cyberdéfense de pointe."
+    },
+    {
+      "title": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
+      "url": "https://korben.info/geardox-emulateur-dos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-16T13:14:59.000Z",
+      "category": "other",
+      "tags": [
+        "emulator",
+        "dos",
+        "retro gaming"
+      ],
+      "tldr": "Geardox est un émulateur DOS capable de reconnaître les jeux pour configurer automatiquement la machine virtuelle adéquate."
+    }
+  ]
+}

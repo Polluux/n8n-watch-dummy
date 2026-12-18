@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:30:12.425Z",
+  "intro": "L'actualité technique de ce jour met en lumière des enjeux critiques de sécurité, illustrés par des vulnérabilités d'authentification et des failles d'intégrité logicielle affectant aussi bien les outils du quotidien que les écosystèmes connectés. Les discussions techniques abordent également la rigueur de la vérification formelle au niveau du code machine et les complexités d'optimisation des performances des compilateurs. Enfin, l'écosystème logiciel évolue avec de nouvelles annonces en matière d'intelligence artificielle et d'alternatives aux frameworks lourds pour le développement d'applications.",
+  "count": 10,
+  "items": [
+    {
+      "title": "Why I built free, ad-free, big-print Android apps for my mum (and the UI traps that trip up older users)",
+      "url": "https://dev.to/seniorapps/why-i-built-free-ad-free-big-print-android-apps-for-my-mum-and-the-ui-traps-that-trip-up-older-575n",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-18T08:28:03.000Z",
+      "category": "dev",
+      "tags": [
+        "android",
+        "ui",
+        "ux",
+        "mobile"
+      ],
+      "tldr": "Un développeur partage son expérience de création d'applications Android simples et sans publicités adaptées aux personnes âgées, en soulignant les pièges d'interface à éviter."
+    },
+    {
+      "title": "1Password's Closed Shadow Root Held. The Menu's Height Still Leaked.",
+      "url": "https://dev.to/korayyalcin/1passwords-closed-shadow-root-held-the-menus-height-still-leaked-45d0",
+      "source": "devto",
+      "sourceName": "dev.to",
+      "publishedAt": "2026-12-18T08:25:27.000Z",
+      "category": "security",
+      "tags": [
+        "1password",
+        "security",
+        "shadowroot",
+        "css"
+      ],
+      "tldr": "Une analyse d'une vulnérabilité où, bien que le Shadow Root fermé de 1Password ait résisté, la hauteur du menu a révélé des informations sensibles."
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "category": "security",
+      "tags": [
+        "formal-verification",
+        "signal",
+        "security",
+        "machine-code"
+      ],
+      "tldr": "Une étude se penche sur la vérification formelle de la sécurité de l'application Signal directement au niveau du code machine."
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T02:14:33.000Z",
+      "category": "dev",
+      "tags": [
+        "rust",
+        "cpp",
+        "sorting",
+        "performance"
+      ],
+      "tldr": "Cet article met en lumière un problème de performance quadratique dans le tri de chaînes de caractères au sein de GCC, Clang et Rust."
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T20:44:55.000Z",
+      "category": "security",
+      "tags": [
+        "keycloak",
+        "cve",
+        "authentication",
+        "security"
+      ],
+      "tldr": "Une vulnérabilité critique de contournement d'authentification et de prise de compte a été découverte dans Keycloak."
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "category": "ai",
+      "tags": [
+        "mistral",
+        "ai",
+        "llm",
+        "models"
+      ],
+      "tldr": "Mistral annonce la sortie de ses nouveaux modèles d'intelligence artificielle, Mistral 5 Nano et Flash."
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "category": "security",
+      "tags": [
+        "1password",
+        "leak",
+        "autofill",
+        "security"
+      ],
+      "tldr": "Un problème de fuite via l'autofill de 1Password a exposé des noms, des adresses e-mail ainsi que des numéros de carte bancaire partiels."
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "category": "dev",
+      "tags": [
+        "electron",
+        "desktop",
+        "web",
+        "rune"
+      ],
+      "tldr": "Le projet abandonne Electron au profit du framework Rune pour ses applications de bureau natives et web."
+    },
+    {
+      "title": "Bouilloire, ampoule ou mur lumineux : une seule clé ouvrait 37 millions d’objets Govee",
+      "url": "https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/",
+      "source": "nxt",
+      "sourceName": "Next",
+      "publishedAt": "2026-12-17T13:20:40.000Z",
+      "category": "security",
+      "tags": [
+        "iot",
+        "govee",
+        "vulnerability",
+        "security"
+      ],
+      "tldr": "Une faille de sécurité majeure dans l'application Govee a exposé des millions d'objets connectés à cause d'une clé de sécurité unique et prévisible."
+    },
+    {
+      "title": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
+      "url": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
+      "source": "kbn",
+      "sourceName": "Korben",
+      "publishedAt": "2026-12-17T11:58:11.000Z",
+      "category": "security",
+      "tags": [
+        "drupal",
+        "jsonapi",
+        "patch",
+        "security"
+      ],
+      "tldr": "Une faille de sécurité activement exploitée touche le module JSON:API de Drupal, nécessitant une mise à jour ou l'application immédiate d'un correctif."
+    }
+  ]
+}
